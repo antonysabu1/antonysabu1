@@ -50,9 +50,9 @@ CSE (Cyber Security) student at **St. Joseph's College of Engineering and Techno
 
 ### 🗂️ More Projects
 
-- 🚀 [honeypot_adapter](https://github.com/antonysabu1/honeypot_adapter) — an adapter for honeypot ⭐ 2
-- 🚀 [aes-gcm-256](https://github.com/antonysabu1/aes-gcm-256) ⭐ 2
-- 📡 [port-scan-analyzer](https://github.com/antonysabu1/port-scan-analyzer) — A Docker-based detection engineering lab to simulate, analyze, and detect network port scanning and reconnaissance activities. ⭐ 2
+- 🚀 [aes-gcm-256](https://github.com/antonysabu1/aes-gcm-256) ⭐ 1
+- 🚀 [honeypot_adapter](https://github.com/antonysabu1/honeypot_adapter) — an adapter for honeypot ⭐ 1
+- 📡 [reverse-shell-detector-](https://github.com/antonysabu1/reverse-shell-detector-) — An isolated lab environment for studying reverse shell network patterns, detection techniques, and evasion strategies through controlled simulations and live traffic analysis. ⭐ 1
 <!-- PROJECTS:END -->
 
 ---
@@ -103,7 +103,7 @@ _No public activity yet._
 <i>"Security is not a product, but a process." — Bruce Schneier</i>
 <br/>
 <sub>README updates daily via GitHub Actions. Last updated: <!-- LAST_UPDATED:START -->
-2026-11-25 16:30 UTC
+2026-12-14 23:57 UTC
 <!-- LAST_UPDATED:END --></sub>
 
 </div>

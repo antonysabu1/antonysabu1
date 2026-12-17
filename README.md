@@ -87,7 +87,7 @@ CSE (Cyber Security) student at **St. Joseph's College of Engineering and Techno
 ## Recent Activity
 
 <!-- ACTIVITY:START -->
-_No public activity yet._
+1. ⭐ Starred [`aravind-manoj/BrowserLinux`](https://github.com/aravind-manoj/BrowserLinux) <sub>Dec 17, 2026</sub>
 <!-- ACTIVITY:END -->
 
 ---
@@ -103,7 +103,7 @@ _No public activity yet._
 <i>"Security is not a product, but a process." — Bruce Schneier</i>
 <br/>
 <sub>README updates daily via GitHub Actions. Last updated: <!-- LAST_UPDATED:START -->
-2026-12-14 23:57 UTC
+2026-12-17 12:07 UTC
 <!-- LAST_UPDATED:END --></sub>
 
 </div>
